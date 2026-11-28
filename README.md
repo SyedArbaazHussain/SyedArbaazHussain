@@ -46,7 +46,7 @@
 
 # 🧩 All Featured Projects
 
-### [🏢 Personal/Student Projects](https://github.com/SyedArbaazHussain?tab=repositories)
+### [🙍‍♂️ Personal Projects](https://github.com/SyedArbaazHussain?tab=repositories)
 | 🚀 Project | 📌 Description | ⭐ Stars | 🍴 Forks |
 |-----------|----------------|---------|----------|
 | **[FallSafe-yolo11](https://github.com/FallSafe/FallSafe-yolo11)** | YOLO11-powered real-time fall detection system for CCTV | ![](https://img.shields.io/github/stars/FallSafe/FallSafe-yolo11?style=flat-square) | ![](https://img.shields.io/github/forks/FallSafe/FallSafe-yolo11?style=flat-square) |
@@ -56,14 +56,14 @@
 
 ---
 
-### [🏢 FlexTail Projects](https://github.com/FlexTail)
+### [📦 FlexTail Projects](https://github.com/FlexTail)
 | 🚀 Project | 📌 Description | ⭐ Stars | 🍴 Forks |
 |-----------|----------------|---------|----------|
 | **[npm-flextail](https://github.com/FlexTail/npm-flextail)** | Official NPM distribution repo for FlexTail | ![](https://img.shields.io/github/stars/FlexTail/npm-flextail?style=flat-square) | ![](https://img.shields.io/github/forks/FlexTail/npm-flextail?style=flat-square) |
 
 ---
 
-### [📦 JigsawUI Projects](https://github.com/JigsawUI)
+### [🧩 JigsawUI Projects](https://github.com/JigsawUI)
 | 🚀 Project | 📌 Description | ⭐ Stars | 🍴 Forks |
 |-----------|----------------|---------|----------|
 | **[JigsawUI](https://github.com/JigsawUI/JigsawUI-Components)** | Enhanced FallSafe pipeline with cloud analytics | ![](https://img.shields.io/github/stars/JigsawUI/JigsawUI?style=flat-square) | ![](https://img.shields.io/github/forks/JigsawUI/JigsawUI?style=flat-square) |
