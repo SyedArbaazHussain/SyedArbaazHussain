@@ -4,9 +4,9 @@
 
 <table>
   <tr>
-   <!-- <td width="340">
-      <img src="https://raw.githubusercontent.com/SyedArbaazHussain/Portfolio/gh-pages/me-head-circle.png" width="350" />
-    </td> -->
+   <td width="300">
+      <img src="https://raw.githubusercontent.com/SyedArbaazHussain/Portfolio/gh-pages/me-head-circle.png" width="300" />
+    </td>
     <td>
       <h1> <strong>SYED ARBAAZ HUSSAIN</strong></h1>
       <h4><em>AS400 Developer • Full-Stack Developer • Software Developer</em></h4>
@@ -14,7 +14,7 @@
 
 <picture>
   <source srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SyedArbaazHussain&theme=github_dark" media="(prefers-color-scheme: dark)">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SyedArbaazHussain&theme=github" height="165">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SyedArbaazHussain&theme=github" height="180">
 </picture>
     </td>
   </tr>
@@ -27,7 +27,7 @@
 
 
 ### 🔗 <strong>Explore My Work</strong>  
-🌐 <strong>Portfolio:</strong> https://syedarbaazhussain.github.io/Portfolio/
+🌐 <strong>Portfolio:</strong> https://portfolio.arbaaz.work.gd/
 
 </div>
 
@@ -40,6 +40,33 @@
 - Deploying **AI-powered real-time systems** (vision & recognition)
 - Engineering **stable, scalable backend architectures**
 - Advocating for **clean, maintainable, high-performance codebases**
+
+
+---
+
+# 🧩 All Featured Projects
+
+### [🏢 Personal/Student Projects](https://github.com/SyedArbaazHussain?tab=repositories)
+| 🚀 Project | 📌 Description | ⭐ Stars | 🍴 Forks |
+|-----------|----------------|---------|----------|
+| **[FallSafe-yolo11](https://github.com/FallSafe/FallSafe-yolo11)** | YOLO11-powered real-time fall detection system for CCTV | ![](https://img.shields.io/github/stars/FallSafe/FallSafe-yolo11?style=flat-square) | ![](https://img.shields.io/github/forks/FallSafe/FallSafe-yolo11?style=flat-square) |
+| **[FallSafe-yolov8](https://github.com/FallSafe/FallSafe-yolov8)** | CCTV-based fall detection powered by YOLOv8 | ![](https://img.shields.io/github/stars/FallSafe/FallSafe-yolov8?style=flat-square) | ![](https://img.shields.io/github/forks/FallSafe/FallSafe-yolov8?style=flat-square) |
+| **[PumpCare Connect](https://github.com/SyedArbaazHussain/PumpCare-Connect)** | Industrial pump monitoring and analytics | ![](https://img.shields.io/github/stars/SyedArbaazHussain/PumpCare-Connect?style=flat-square) | ![](https://img.shields.io/github/forks/SyedArbaazHussain/PumpCare-Connect?style=flat-square) |
+| **[Portfolio](https://github.com/SyedArbaazHussain/Portfolio)** | Personal engineering portfolio | ![](https://img.shields.io/github/stars/SyedArbaazHussain/Portfolio?style=flat-square) | ![](https://img.shields.io/github/forks/SyedArbaazHussain/Portfolio?style=flat-square) |
+
+---
+
+### [🏢 FlexTail Projects](https://github.com/FlexTail)
+| 🚀 Project | 📌 Description | ⭐ Stars | 🍴 Forks |
+|-----------|----------------|---------|----------|
+| **[npm-flextail](https://github.com/FlexTail/npm-flextail)** | Official NPM distribution repo for FlexTail | ![](https://img.shields.io/github/stars/FlexTail/npm-flextail?style=flat-square) | ![](https://img.shields.io/github/forks/FlexTail/npm-flextail?style=flat-square) |
+
+---
+
+### [📦 JigsawUI Projects](https://github.com/JigsawUI)
+| 🚀 Project | 📌 Description | ⭐ Stars | 🍴 Forks |
+|-----------|----------------|---------|----------|
+| **[JigsawUI](https://github.com/JigsawUI/JigsawUI-Components)** | Enhanced FallSafe pipeline with cloud analytics | ![](https://img.shields.io/github/stars/JigsawUI/JigsawUI?style=flat-square) | ![](https://img.shields.io/github/forks/JigsawUI/JigsawUI?style=flat-square) |
 
 ---
 
@@ -112,31 +139,7 @@
 
 ---
 
-# 🧩 All Featured Projects
-
-### [🏢 Personal/Student Projects](https://github.com/SyedArbaazHussain?tab=repositories)
-| 🚀 Project | 📌 Description | ⭐ Stars | 🍴 Forks |
-|-----------|----------------|---------|----------|
-| **[FallSafe-yolo11](https://github.com/FallSafe/FallSafe-yolo11)** | YOLO11-powered real-time fall detection system for CCTV | ![](https://img.shields.io/github/stars/FallSafe/FallSafe-yolo11?style=flat-square) | ![](https://img.shields.io/github/forks/FallSafe/FallSafe-yolo11?style=flat-square) |
-| **[FallSafe-yolov8](https://github.com/FallSafe/FallSafe-yolov8)** | CCTV-based fall detection powered by YOLOv8 | ![](https://img.shields.io/github/stars/FallSafe/FallSafe-yolov8?style=flat-square) | ![](https://img.shields.io/github/forks/FallSafe/FallSafe-yolov8?style=flat-square) |
-| **[PumpCare Connect](https://github.com/SyedArbaazHussain/PumpCare-Connect)** | Industrial pump monitoring and analytics | ![](https://img.shields.io/github/stars/SyedArbaazHussain/PumpCare-Connect?style=flat-square) | ![](https://img.shields.io/github/forks/SyedArbaazHussain/PumpCare-Connect?style=flat-square) |
-| **[Portfolio](https://github.com/SyedArbaazHussain/Portfolio)** | Personal engineering portfolio | ![](https://img.shields.io/github/stars/SyedArbaazHussain/Portfolio?style=flat-square) | ![](https://img.shields.io/github/forks/SyedArbaazHussain/Portfolio?style=flat-square) |
-
----
-
-### [🏢 FlexTail Projects](https://github.com/FlexTail)
-| 🚀 Project | 📌 Description | ⭐ Stars | 🍴 Forks |
-|-----------|----------------|---------|----------|
-| **[npm-flextail](https://github.com/FlexTail/npm-flextail)** | Official NPM distribution repo for FlexTail | ![](https://img.shields.io/github/stars/FlexTail/npm-flextail?style=flat-square) | ![](https://img.shields.io/github/forks/FlexTail/npm-flextail?style=flat-square) |
-
----
-
-### [📦 JigsawUI Projects](https://github.com/JigsawUI)
-| 🚀 Project | 📌 Description | ⭐ Stars | 🍴 Forks |
-|-----------|----------------|---------|----------|
-| **[JigsawUI](https://github.com/JigsawUI/JigsawUI-Components)** | Enhanced FallSafe pipeline with cloud analytics | ![](https://img.shields.io/github/stars/JigsawUI/JigsawUI?style=flat-square) | ![](https://img.shields.io/github/forks/JigsawUI/JigsawUI?style=flat-square) |
-
----
+<!--
 
 ## 📊 My Github Analytics
 <div align="center">
@@ -149,7 +152,7 @@
 |----------|--------------------|-------| ---------|
 | <picture><source srcset="https://github-readme-streaks.vercel.app?user=SyedArbaazHussain&theme=dark&hide_border=true" media="(prefers-color-scheme: dark)"><img src="https://github-readme-streaks.vercel.app?user=SyedArbaazHussain&theme=light&hide_border=true" height="150"></picture> | <picture><source srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SyedArbaazHussain&theme=github_dark" media="(prefers-color-scheme: dark)"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SyedArbaazHussain&theme=github" height="150"></picture> | <picture><source srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SyedArbaazHussain&theme=github_dark" media="(prefers-color-scheme: dark)"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SyedArbaazHussain&theme=github" height="150"></picture> | <picture><source srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SyedArbaazHussain&theme=github_dark" media="(prefers-color-scheme: dark)"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SyedArbaazHussain&theme=github" height="150"></picture> |
 
-
+-->
   
 ### 🐍 Contribution Graph
 <img src="https://raw.githubusercontent.com/SyedArbaazHussain/SyedArbaazHussain/output/snake.svg" height="180"/>
@@ -162,6 +165,7 @@
 - **[Adithi Ngatty](https://github.com/AdithiNgatty), [Prabuddh Shetty](https://github.com/Prabuddhshetty901), [Shreya Rao](https://github.com/shreyarao515):** Co-authors of the [FallSafe](https://github.com/FallSafe) project.
 - **[Prabuddh Shetty](https://github.com/Prabuddhshetty901), [Shamith Kumar Shetty](https://github.com/Shamithkumarshetty):** Co-authors of the [PumpCare Connect](https://github.com/SyedArbaazHussain/PumpCare-Connect) project.
 
+<!--
 ---
 
 ## ✨ Fun Fact About Me
@@ -170,6 +174,8 @@
 - ☕ I'm always up for a good coffee chat about technology and innovation.
 - 🔍 My curiosity drives me to continuously learn about new technologies and software concepts.
 - 🤖 I have a keen interest in Android development and software engineering principles.
+
+-->
 
 ---
 
@@ -186,11 +192,11 @@
 
 </div>
 
-<br/>
+<!-- <br/>
 
 <div align="center">
 
 ### Thanks for stopping by!  
 ✨ <em>Let’s build together</em> 😊.
 
-</div>
+</div> -->
